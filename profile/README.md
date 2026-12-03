@@ -36,7 +36,7 @@ addresses, sends and transfers.
 
 | Repository | What it is |
 |---|---|
-| [buxapi-mcp](https://github.com/buxapi-org/buxapi-mcp) | MCP server. Gives an AI coding assistant real tools against your wallet. On npm as `@buxapi/mcp`. |
-| [buxapi-woocommerce](https://github.com/buxapi-org/buxapi-woocommerce) | Crypto payment gateway for WooCommerce |
-| [buxapi-prestashop](https://github.com/buxapi-org/buxapi-prestashop) | Crypto payment module for PrestaShop 1.7 and 8 |
-| [buxapi-opencart](https://github.com/buxapi-org/buxapi-opencart) | Crypto payment extension for OpenCart 4 |
+| [buxapi-mcp](https://github.com/buxapi/buxapi-mcp) | MCP server. Gives an AI coding assistant real tools against your wallet. On npm as `@buxapi/mcp`. |
+| [buxapi-woocommerce](https://github.com/buxapi/buxapi-woocommerce) | Crypto payment gateway for WooCommerce |
+| [buxapi-prestashop](https://github.com/buxapi/buxapi-prestashop) | Crypto payment module for PrestaShop 1.7 and 8 |
+| [buxapi-opencart](https://github.com/buxapi/buxapi-opencart) | Crypto payment extension for OpenCart 4 |
